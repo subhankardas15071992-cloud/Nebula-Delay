@@ -75,6 +75,9 @@ Nebula Delay is open-source software licensed under the GNU Affero General Publi
 ---
 
 **Reporting Issues:**
-For reporting any issues create an issue on the Github repository.
+
+Paid users can directly report their issue in the following online form:
+
+https://forms.gle/vJW7xy5eem4V9zWt6
 
 (Support for issues is only available for users who pay $6 or higher, free users and those who have paid less than $6 are expected to resolve issues on their own)
